@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สมัครสมาชิก</title>
+  <style>
+    body {
+      margin: 32px 16px;
+    }
+
+    form {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+
+    <fieldset>
+     <h1>สมัครสมาชิก</h1>
+
+      <p>
+        <label for="prefix">คำนำหน้า</label>
+        <select id="prefix" name="prefix" required>
+          <option value="mr">นาย</option>
+          <option value="mrs">นาง</option>
+          <option value="ms">นางสาว</option>
+        </select>
+
+        <label for="firstname">ชื่อ</label>
+        <input type="text" id="firstname" name="firstname" required autocomplete="given-name">
+
+        <label for="lastname">นามสกุล</label>
+        <input type="text" id="lastname" name="lastname" required autocomplete="family-name">
+      </p>
+
+      <p>
+        <label for="birthdate">วัน เดือน ปีเกิด</label>
+        <input type="date" id="birthdate" name="birthdate" min="1950-01-01" max="2010-12-31" required>
+
+        <label for="phone">เบอร์มือถือ</label>
+        <input type="tel" id="phone" name="phone" inputmode="numeric" maxlength="10" pattern="0[0-9]{9}" required
+          autocomplete="tel">
+      </p>
+
+      <p>เพศ<br>
+        <input type="radio" id="male" name="gender" value="male" checked>
+        <label for="male">ชาย</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">หญิง</label>
+      </p>
+
+      <p>
+        <label for="email">อีเมล</label><br>
+        <input type="email" id="email" name="email" required autocomplete="email">
+      </p>
+
+      <p>
+        <label for="password">รหัสผ่าน</label><br>
+        <input type="password" id="password" name="password" required minlength="8" required
+          autocomplete="new-password">
+      </p>
+
+      <p>
+      <button type="submit">ถัดไป</button>
+    </p>
+
+    </fieldset>
+  </form>
+
+</body>
+
+</html>
